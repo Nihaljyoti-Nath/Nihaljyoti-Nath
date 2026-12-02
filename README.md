@@ -2,7 +2,7 @@
 
 Remote Data Annotator at 2une (Physics Wallah), open to **Data Analyst** and **Data Entry** roles.
 
-**Skills:** Excel • SQL • Tableau • Data Cleaning • Data Entry
+**Skills:** Excel • SQL • Tableau • Data Cleaning • Data Visualization • Exploratory Data Analysis 
 
 📊 See my work: [Data-Analyst-Portfolio](https://github.com/Nihaljyoti-Nath/Data-Analyst-Portfolio)
 
